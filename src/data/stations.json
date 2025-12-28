@@ -1,0 +1,285 @@
+{
+  "stations": [
+    {
+      "id": "csmt",
+      "name": "Chhatrapati Shivaji Maharaj Terminus",
+      "code": "CSMT",
+      "aliases": ["CST", "VT", "Victoria Terminus", "Chhatrapati Shivaji Terminus"],
+      "line": "Central",
+      "zone": 1,
+      "coordinates": {
+        "latitude": 18.9401,
+        "longitude": 72.8352
+      },
+      "facilities": [
+        {"type": "parking", "available": true},
+        {"type": "food_court", "available": true},
+        {"type": "atm", "available": true},
+        {"type": "wheelchair_access", "available": true}
+      ]
+    },
+    {
+      "id": "byculla",
+      "name": "Byculla",
+      "code": "BYC",
+      "aliases": ["Byculla"],
+      "line": "Central",
+      "zone": 1,
+      "facilities": [
+        {"type": "parking", "available": false},
+        {"type": "food_stalls", "available": true}
+      ]
+    },
+    {
+      "id": "dadar_central",
+      "name": "Dadar",
+      "code": "DR",
+      "aliases": ["Dadar Central", "DNA"],
+      "line": "Central",
+      "zone": 2,
+      "coordinates": {
+        "latitude": 19.0176,
+        "longitude": 72.8562
+      },
+      "facilities": [
+        {"type": "major_junction", "available": true},
+        {"type": "food_court", "available": true},
+        {"type": "book_stall", "available": true}
+      ]
+    },
+    {
+      "id": "kurla",
+      "name": "Kurla",
+      "code": "KRL",
+      "aliases": ["Kurla Junction"],
+      "line": "Central",
+      "zone": 2,
+      "facilities": [
+        {"type": "major_junction", "available": true},
+        {"type": "parking", "available": true}
+      ]
+    },
+    {
+      "id": "kalyan",
+      "name": "Kalyan",
+      "code": "KYN",
+      "aliases": ["Kalyan Junction"],
+      "line": "Central",
+      "zone": 3,
+      "facilities": [
+        {"type": "major_junction", "available": true},
+        {"type": "food_court", "available": true},
+        {"type": "waiting_room", "available": true}
+      ]
+    },
+    {
+      "id": "thakurli",
+      "name": "Thakurli",
+      "code": "THK",
+      "aliases": [],
+      "line": "Central",
+      "zone": 3,
+      "facilities": [
+        {"type": "basic_amenities", "available": true}
+      ]
+    },
+    {
+      "id": "dombivli",
+      "name": "Dombivli",
+      "code": "DI",
+      "aliases": ["Dombivali"],
+      "line": "Central",
+      "zone": 3,
+      "facilities": [
+        {"type": "food_stalls", "available": true},
+        {"type": "parking", "available": true}
+      ]
+    },
+    {
+      "id": "churchgate",
+      "name": "Churchgate",
+      "code": "CCG",
+      "aliases": [],
+      "line": "Western",
+      "zone": 1,
+      "coordinates": {
+        "latitude": 18.9322,
+        "longitude": 72.8264
+      },
+      "facilities": [
+        {"type": "terminus", "available": true},
+        {"type": "food_court", "available": true},
+        {"type": "atm", "available": true}
+      ]
+    },
+    {
+      "id": "marine_lines",
+      "name": "Marine Lines",
+      "code": "ML",
+      "aliases": [],
+      "line": "Western",
+      "zone": 1,
+      "facilities": [
+        {"type": "basic_amenities", "available": true}
+      ]
+    },
+    {
+      "id": "charni_road",
+      "name": "Charni Road",
+      "code": "CRD",
+      "aliases": [],
+      "line": "Western",
+      "zone": 1,
+      "facilities": [
+        {"type": "basic_amenities", "available": true}
+      ]
+    },
+    {
+      "id": "dadar_western",
+      "name": "Dadar",
+      "code": "DDR",
+      "aliases": ["Dadar Western"],
+      "line": "Western",
+      "zone": 2,
+      "facilities": [
+        {"type": "major_junction", "available": true},
+        {"type": "food_court", "available": true}
+      ]
+    },
+    {
+      "id": "bandra",
+      "name": "Bandra",
+      "code": "BDR",
+      "aliases": ["Bandra Terminus"],
+      "line": "Western",
+      "zone": 2,
+      "coordinates": {
+        "latitude": 19.0544,
+        "longitude": 72.8406
+      },
+      "facilities": [
+        {"type": "major_station", "available": true},
+        {"type": "food_court", "available": true},
+        {"type": "parking", "available": true}
+      ]
+    },
+    {
+      "id": "andheri",
+      "name": "Andheri",
+      "code": "ADH",
+      "aliases": ["ANR", "Andheri East", "Andheri West"],
+      "line": "Western",
+      "zone": 2,
+      "facilities": [
+        {"type": "major_junction", "available": true},
+        {"type": "metro_connection", "available": true},
+        {"type": "food_court", "available": true}
+      ]
+    },
+    {
+      "id": "jogeshwari",
+      "name": "Jogeshwari",
+      "code": "JGR",
+      "aliases": [],
+      "line": "Western",
+      "zone": 2,
+      "facilities": [
+        {"type": "basic_amenities", "available": true}
+      ]
+    },
+    {
+      "id": "goregaon",
+      "name": "Goregaon",
+      "code": "GRD",
+      "aliases": [],
+      "line": "Western",
+      "zone": 2,
+      "facilities": [
+        {"type": "food_stalls", "available": true},
+        {"type": "parking", "available": true}
+      ]
+    },
+    {
+      "id": "malad",
+      "name": "Malad",
+      "code": "MLV",
+      "aliases": [],
+      "line": "Western",
+      "zone": 3,
+      "facilities": [
+        {"type": "food_stalls", "available": true}
+      ]
+    },
+    {
+      "id": "kandivali",
+      "name": "Kandivali",
+      "code": "KDL",
+      "aliases": [],
+      "line": "Western",
+      "zone": 3,
+      "facilities": [
+        {"type": "basic_amenities", "available": true}
+      ]
+    },
+    {
+      "id": "borivali",
+      "name": "Borivali",
+      "code": "BVD",
+      "aliases": [],
+      "line": "Western",
+      "zone": 3,
+      "facilities": [
+        {"type": "major_station", "available": true},
+        {"type": "food_court", "available": true},
+        {"type": "parking", "available": true}
+      ]
+    },
+    {
+      "id": "panvel",
+      "name": "Panvel",
+      "code": "PNVL",
+      "aliases": [],
+      "line": "Harbor",
+      "zone": 4,
+      "facilities": [
+        {"type": "major_junction", "available": true},
+        {"type": "food_court", "available": true}
+      ]
+    },
+    {
+      "id": "vashi",
+      "name": "Vashi",
+      "code": "VSD",
+      "aliases": [],
+      "line": "Harbor",
+      "zone": 3,
+      "facilities": [
+        {"type": "food_stalls", "available": true},
+        {"type": "parking", "available": true}
+      ]
+    },
+    {
+      "id": "nerul",
+      "name": "Nerul",
+      "code": "NRM",
+      "aliases": [],
+      "line": "Harbor",
+      "zone": 3,
+      "facilities": [
+        {"type": "basic_amenities", "available": true}
+      ]
+    },
+    {
+      "id": "cbd_belapur",
+      "name": "CBD Belapur",
+      "code": "CBD",
+      "aliases": ["Belapur"],
+      "line": "Harbor",
+      "zone": 3,
+      "facilities": [
+        {"type": "business_district", "available": true},
+        {"type": "food_court", "available": true}
+      ]
+    }
+  ]
+}

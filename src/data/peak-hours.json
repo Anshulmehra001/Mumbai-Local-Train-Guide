@@ -1,0 +1,46 @@
+{
+  "peakHourPatterns": [
+    {
+      "startTime": "07:00",
+      "endTime": "11:00",
+      "direction": "towards_cst",
+      "crowdMultiplier": 2.5,
+      "description": "Morning rush towards business districts"
+    },
+    {
+      "startTime": "07:00",
+      "endTime": "11:00",
+      "direction": "away_from_cst",
+      "crowdMultiplier": 1.2,
+      "description": "Morning moderate crowd away from business districts"
+    },
+    {
+      "startTime": "17:00",
+      "endTime": "21:00",
+      "direction": "away_from_cst",
+      "crowdMultiplier": 2.8,
+      "description": "Evening rush away from business districts"
+    },
+    {
+      "startTime": "17:00",
+      "endTime": "21:00",
+      "direction": "towards_cst",
+      "crowdMultiplier": 1.3,
+      "description": "Evening moderate crowd towards business districts"
+    }
+  ],
+  "offPeakHours": [
+    {
+      "startTime": "11:00",
+      "endTime": "17:00",
+      "crowdMultiplier": 0.6,
+      "description": "Comfortable afternoon travel"
+    },
+    {
+      "startTime": "21:00",
+      "endTime": "07:00",
+      "crowdMultiplier": 0.4,
+      "description": "Very comfortable late night/early morning travel"
+    }
+  ]
+}
